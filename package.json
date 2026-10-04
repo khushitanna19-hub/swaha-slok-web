@@ -1,0 +1,16 @@
+{
+  "name": "swaha-slok-web",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.23.0",
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild", "next", "sharp"]
+  },
+  "scripts": {
+    "dev:web": "pnpm --filter @swaha/web dev",
+    "dev:cms": "pnpm --filter @swaha/cms dev",
+    "build:web": "pnpm --filter @swaha/web build",
+    "build:cms": "pnpm --filter @swaha/cms build",
+    "typecheck": "pnpm -r typecheck"
+  }
+}

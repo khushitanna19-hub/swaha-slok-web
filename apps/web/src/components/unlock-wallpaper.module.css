@@ -1,0 +1,100 @@
+.card {
+  margin-top: 1rem;
+  border: 2px dashed var(--color-primary, #b3541e);
+  background: #fdf3ea;
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+}
+
+.heading {
+  margin: 0 0 0.4rem;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-primary-dark, #8f3f12);
+}
+
+.note {
+  margin: 0 0 0.6rem;
+  color: #7a5a44;
+  font-size: 0.95rem;
+}
+
+.shlokPreview {
+  margin: 0 0 0.8rem;
+  font-weight: 700;
+  color: var(--color-text, #2b1a10);
+  font-size: 1rem;
+}
+
+.cta {
+  min-height: 48px;
+  padding: 0 1.2rem;
+  border: none;
+  border-radius: 10px;
+  background: var(--color-primary, #b3541e);
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(43, 26, 16, 0.2);
+}
+
+.cta:hover:not(:disabled) {
+  background: var(--color-primary-dark, #8f3f12);
+}
+
+.cta:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cta:focus-visible {
+  outline: 3px solid #b3541e;
+  outline-offset: 2px;
+}
+
+.unlocked {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.success {
+  margin: 0;
+  font-weight: 700;
+  color: #1b5e20;
+}
+
+.shlok {
+  margin: 0;
+  padding: 0.7rem 0.9rem;
+  background: #fff;
+  border: 1px solid var(--color-border, #e0c9b8);
+  border-radius: 8px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--color-text, #2b1a10);
+}
+
+.download {
+  display: inline-block;
+  min-height: 48px;
+  padding: 0.8rem 1.2rem;
+  border-radius: 10px;
+  background: #1b5e20;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+}
+
+.download:focus-visible {
+  outline: 3px solid #1b5e20;
+  outline-offset: 2px;
+}
+
+.error {
+  margin: 0.6rem 0 0;
+  color: #b3261e;
+  font-weight: 600;
+}

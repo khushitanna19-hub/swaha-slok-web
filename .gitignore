@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.next/
+out/
+*.tsbuildinfo
+.env
+.env.local
+.DS_Store
+
+# debug / scratch artifacts
+live-error.html
+live-error2.html
+live3.html
+web-error.html
+web-error.json
+web-error2.json
+parse-error.cjs

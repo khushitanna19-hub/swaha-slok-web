@@ -1,0 +1,42 @@
+.readonly {
+  display: inline-flex;
+  gap: 2px;
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.on {
+  color: #e0972b;
+}
+
+.off {
+  color: var(--color-border);
+}
+
+.group {
+  display: inline-flex;
+  gap: var(--space-1);
+}
+
+.star {
+  background: none;
+  border: none;
+  padding: 0 2px;
+  min-height: 48px;
+  min-width: 40px;
+  font-size: 1.8rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.starOn {
+  color: #e0972b;
+}
+
+.starOff {
+  color: var(--color-border);
+}
+
+.star:hover {
+  color: #c07c18;
+}

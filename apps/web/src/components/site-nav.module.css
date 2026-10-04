@@ -1,0 +1,123 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 247, 240, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.inner {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0.65rem clamp(1rem, 4vw, 3rem);
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  flex: 1 1 auto;
+}
+
+.link {
+  color: var(--color-text);
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.35rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.link:hover {
+  color: var(--color-primary-dark);
+  border-bottom-color: var(--color-border);
+}
+
+.link[aria-current='page'] {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-left: auto;
+}
+
+.account {
+  color: var(--color-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Only a signed-in name/email is clipped; "Log in" must stay readable. */
+.accountTruncate {
+  max-width: 18ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.account:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+.signOut {
+  background: none;
+  border: none;
+  padding: 0;
+  min-height: 48px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--color-primary);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.signOut:hover {
+  color: var(--color-primary-dark);
+}
+
+.profileIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: var(--color-text);
+  border-radius: 50%;
+  text-decoration: none;
+}
+
+.profileIcon:hover {
+  color: var(--color-primary);
+  background: var(--color-surface);
+}
+
+@media (max-width: 640px) {
+  .inner {
+    gap: var(--space-2);
+  }
+
+  .links {
+    order: 3;
+    width: 100%;
+    gap: var(--space-3);
+  }
+}

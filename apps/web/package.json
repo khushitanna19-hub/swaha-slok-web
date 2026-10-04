@@ -1,0 +1,26 @@
+{
+  "name": "@swaha/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start -p 3001",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "fetch:lyrics-bg": "node ../../scripts/fetch-lyrics-bg.mjs"
+  },
+  "dependencies": {
+    "@swaha/contracts": "workspace:*",
+    "@swaha/i18n": "workspace:*",
+    "next": "^15.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.5.0"
+  }
+}

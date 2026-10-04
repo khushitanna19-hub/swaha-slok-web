@@ -1,0 +1,44 @@
+.page {
+  padding: var(--space-7) 0 var(--space-6);
+}
+
+.header {
+  max-width: 62ch;
+}
+
+.intro {
+  font-size: var(--text-lg);
+  color: var(--color-muted);
+}
+
+.block {
+  max-width: 68ch;
+  margin-top: var(--space-6);
+}
+
+.values {
+  list-style: none;
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--space-5);
+}
+
+.values li {
+  padding-top: var(--space-4);
+  border-top: 2px solid var(--color-border);
+}
+
+.values h3 {
+  margin-top: 0;
+}
+
+.values p {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.ctaRow {
+  margin-top: var(--space-6);
+}

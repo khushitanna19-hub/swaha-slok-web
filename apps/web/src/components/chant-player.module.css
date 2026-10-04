@@ -1,0 +1,119 @@
+.chantCard {
+  display: grid;
+  gap: 0;
+  width: 100%;
+}
+
+.player {
+  display: grid;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.9rem 1rem 1rem;
+  background: var(--color-surface, #fff);
+  border: 1px solid var(--color-border, #e0c9b8);
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+}
+
+.counterRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.counterLabel {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #7a5a44;
+}
+
+.counterValue {
+  font-size: 2.2rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-primary-dark, #8f3f12);
+  line-height: 1;
+}
+
+.loopBtn {
+  margin-left: auto;
+  min-height: 44px;
+  padding: 0 0.9rem;
+  border: 1px solid var(--color-border, #e0c9b8);
+  background: #fdf3ea;
+  color: var(--color-text, #2b1a10);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.loopBtn:hover {
+  background: #f8e6d6;
+}
+
+.loopBtn:focus-visible {
+  outline: 3px solid #b3541e;
+  outline-offset: 2px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.playBtn {
+  min-width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: none;
+  background: var(--color-primary, #b3541e);
+  color: #fff;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(43, 26, 16, 0.2);
+}
+
+.playBtn:hover {
+  background: var(--color-primary-dark, #8f3f12);
+}
+
+.playBtn:focus-visible {
+  outline: 3px solid #b3541e;
+  outline-offset: 2px;
+}
+
+.syncRow {
+  min-height: 1.2rem;
+}
+
+.syncNote {
+  font-size: 0.85rem;
+  color: #7a5a44;
+}
+
+.syncError {
+  font-size: 0.85rem;
+  color: #b3261e;
+  font-weight: 600;
+}
+
+.error {
+  margin: 0;
+  color: #b3261e;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.title {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-text, #2b1a10);
+}

@@ -1,0 +1,44 @@
+.wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.table th,
+.table td {
+  padding: 0.45rem 0.6rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(169, 119, 79, 0.25);
+  white-space: nowrap;
+}
+
+.table th {
+  color: #8f3f12;
+  font-weight: 700;
+}
+
+.table td {
+  color: #2b1a10;
+}
+
+/* The mahadasha running right now — highlighted like the CMS view. */
+.active td {
+  background: #e3f2fd;
+  font-weight: 600;
+}
+
+.badge {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: #1976d2;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
